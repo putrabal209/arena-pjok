@@ -1,0 +1,878 @@
+{
+ "versi": 1,
+ "sarana": [
+  {
+   "id": "bola-sepak",
+   "nama": "Bola Sepak",
+   "jenis": "sarana",
+   "spek": "Ukuran 5: keliling 68–70 cm, berat 410–450 g",
+   "fungsi": "Alat utama permainan sepak bola",
+   "guna": "Ditendang, digiring, dan disundul",
+   "aman": "Tekanan angin sesuai anjuran; jangan memakai bola yang jahitannya lepas"
+  },
+  {
+   "id": "bola-futsal",
+   "nama": "Bola Futsal",
+   "jenis": "sarana",
+   "spek": "Ukuran 4: keliling 62–64 cm, berat 400–440 g",
+   "fungsi": "Alat utama futsal",
+   "guna": "Digiring dan dioper di lantai",
+   "aman": "Pastikan pantulannya rendah agar mudah dikuasai"
+  },
+  {
+   "id": "bola-voli",
+   "nama": "Bola Voli",
+   "jenis": "sarana",
+   "spek": "Keliling 65–67 cm, berat 260–280 g",
+   "fungsi": "Alat utama bola voli",
+   "guna": "Dipukul, dipassing, dan diservis",
+   "aman": "Pemula memakai bola yang lebih ringan"
+  },
+  {
+   "id": "bola-basket",
+   "nama": "Bola Basket",
+   "jenis": "sarana",
+   "spek": "Ukuran 7 putra, ukuran 6 putri, ukuran 5 anak",
+   "fungsi": "Alat utama bola basket",
+   "guna": "Dipantulkan, dioper, dan ditembakkan",
+   "aman": "Bersihkan permukaan yang licin"
+  },
+  {
+   "id": "bola-tangan",
+   "nama": "Bola Tangan",
+   "jenis": "sarana",
+   "spek": "Ukuran 3 putra 58–60 cm, ukuran 2 putri 54–56 cm",
+   "fungsi": "Alat utama bola tangan",
+   "guna": "Dilempar dan dipantulkan",
+   "aman": "Pilih ukuran yang bisa digenggam"
+  },
+  {
+   "id": "shuttlecock",
+   "nama": "Shuttlecock (Kok)",
+   "jenis": "sarana",
+   "spek": "16 bulu, berat 4,74–5,50 g",
+   "fungsi": "Objek pukulan bulu tangkis",
+   "guna": "Dipukul melewati net",
+   "aman": "Ganti bila bulunya patah"
+  },
+  {
+   "id": "bola-pingpong",
+   "nama": "Bola Tenis Meja",
+   "jenis": "sarana",
+   "spek": "Diameter 40 mm, berat 2,7 g",
+   "fungsi": "Objek pukulan tenis meja",
+   "guna": "Dipukul dengan bet",
+   "aman": "Pungut bola di lantai agar tidak terinjak"
+  },
+  {
+   "id": "bola-tenis",
+   "nama": "Bola Tenis",
+   "jenis": "sarana",
+   "spek": "Diameter 6,54–6,86 cm, berat 56,0–59,4 g",
+   "fungsi": "Objek pukulan tenis",
+   "guna": "Dipukul dengan raket",
+   "aman": "Jangan biarkan bola berserakan di lapangan"
+  },
+  {
+   "id": "bola-takraw",
+   "nama": "Bola Takraw",
+   "jenis": "sarana",
+   "spek": "Putra 170–180 g, putri 150–160 g, bahan sintetis",
+   "fungsi": "Alat utama sepak takraw",
+   "guna": "Disepak dan disundul",
+   "aman": "Pemula memakai bola lunak"
+  },
+  {
+   "id": "bola-softball",
+   "nama": "Bola Softball",
+   "jenis": "sarana",
+   "spek": "Keliling 30,5 cm (12 inci)",
+   "fungsi": "Alat utama softball",
+   "guna": "Dilempar dan dipukul",
+   "aman": "Pakai sarung tangan saat menangkap"
+  },
+  {
+   "id": "bola-baseball",
+   "nama": "Bola Baseball",
+   "jenis": "sarana",
+   "spek": "Keliling 22,9–23,5 cm, berat 142–149 g",
+   "fungsi": "Alat utama baseball",
+   "guna": "Dilempar dan dipukul",
+   "aman": "Bola keras, wajib memakai helm dan sarung tangan"
+  },
+  {
+   "id": "bola-polo",
+   "nama": "Bola Polo Air",
+   "jenis": "sarana",
+   "spek": "Kedap air, permukaan kasar",
+   "fungsi": "Alat utama polo air",
+   "guna": "Dilempar dengan satu tangan",
+   "aman": "Pastikan tidak bocor"
+  },
+  {
+   "id": "raket-bulutangkis",
+   "nama": "Raket Bulu Tangkis",
+   "jenis": "sarana",
+   "spek": "Panjang maksimal 68 cm, lebar maksimal 23 cm",
+   "fungsi": "Memukul kok",
+   "guna": "Servis, lob, smes, dan netting",
+   "aman": "Periksa gagang agar tidak lepas"
+  },
+  {
+   "id": "raket-tenis",
+   "nama": "Raket Tenis",
+   "jenis": "sarana",
+   "spek": "Panjang maksimal 73,7 cm, lebar maksimal 31,7 cm",
+   "fungsi": "Memukul bola tenis",
+   "guna": "Forehand, backhand, dan servis",
+   "aman": "Pilih ukuran pegangan yang pas"
+  },
+  {
+   "id": "bet",
+   "nama": "Bet Tenis Meja",
+   "jenis": "sarana",
+   "spek": "Satu sisi hitam, sisi lain warna cerah berbeda",
+   "fungsi": "Memukul bola",
+   "guna": "Drive, push, dan servis",
+   "aman": "Jangan melempar bet"
+  },
+  {
+   "id": "pemukul",
+   "nama": "Pemukul (Bat)",
+   "jenis": "sarana",
+   "spek": "Softball maksimal 86,4 cm, baseball maksimal 106,7 cm",
+   "fungsi": "Memukul bola",
+   "guna": "Swing dan bunt",
+   "aman": "Letakkan setelah memukul, jangan dilempar"
+  },
+  {
+   "id": "sarung-tangan",
+   "nama": "Sarung Tangan Penangkap",
+   "jenis": "sarana",
+   "spek": "Kulit atau sintetis",
+   "fungsi": "Melindungi tangan",
+   "guna": "Menangkap bola keras",
+   "aman": "Pilih ukuran yang sesuai"
+  },
+  {
+   "id": "net",
+   "nama": "Net",
+   "jenis": "sarana",
+   "spek": "Voli 9,5–10 × 1 m; bulu tangkis 6,1 × 0,76 m; takraw 6,1 × 0,7 m",
+   "fungsi": "Memisahkan dua daerah",
+   "guna": "Rintangan yang harus dilewati bola",
+   "aman": "Pasang kencang dan tutup ujung kabelnya"
+  },
+  {
+   "id": "gawang",
+   "nama": "Gawang",
+   "jenis": "sarana",
+   "spek": "Sepak bola 7,32 × 2,44 m; futsal dan bola tangan 3 × 2 m; polo air 3 × 0,9 m",
+   "fungsi": "Sasaran mencetak gol",
+   "guna": "Tempat kiper bertahan",
+   "aman": "Tambatkan ke tanah agar tidak roboh, jangan bergelantungan"
+  },
+  {
+   "id": "ring-basket",
+   "nama": "Ring Basket",
+   "jenis": "sarana",
+   "spek": "Tinggi 3,05 m, diameter dalam 45 cm, papan 1,80 × 1,05 m",
+   "fungsi": "Sasaran tembakan",
+   "guna": "Mencetak poin",
+   "aman": "Jangan bergantung pada ring; bantalan pada tiang"
+  },
+  {
+   "id": "meja-pingpong",
+   "nama": "Meja Tenis Meja",
+   "jenis": "sarana",
+   "spek": "2,74 × 1,525 × 0,76 m",
+   "fungsi": "Bidang permainan",
+   "guna": "Tempat bola memantul",
+   "aman": "Kunci roda dan kaki meja sebelum dipakai"
+  },
+  {
+   "id": "base",
+   "nama": "Base",
+   "jenis": "sarana",
+   "spek": "38,1 × 38,1 cm",
+   "fungsi": "Tempat aman pelari",
+   "guna": "Diinjak saat berlari",
+   "aman": "Pakai base yang melekat kuat agar tidak bergeser"
+  },
+  {
+   "id": "helm-pemukul",
+   "nama": "Helm Pemukul",
+   "jenis": "sarana",
+   "spek": "Menutup kepala dan telinga",
+   "fungsi": "Melindungi kepala",
+   "guna": "Dipakai pemukul dan pelari",
+   "aman": "Ganti bila retak"
+  },
+  {
+   "id": "peluit",
+   "nama": "Peluit",
+   "jenis": "sarana",
+   "spek": "Logam atau plastik",
+   "fungsi": "Memberi tanda",
+   "guna": "Memulai dan menghentikan permainan",
+   "aman": "Jangan meniup tepat di dekat telinga"
+  },
+  {
+   "id": "kartu-wasit",
+   "nama": "Kartu Wasit",
+   "jenis": "sarana",
+   "spek": "Kuning dan merah, sekitar 8 × 11 cm",
+   "fungsi": "Memberi tanda hukuman",
+   "guna": "Peringatan dan pengusiran",
+   "aman": "Simpan di saku terpisah"
+  },
+  {
+   "id": "stopwatch",
+   "nama": "Stopwatch",
+   "jenis": "sarana",
+   "spek": "Ketelitian 0,01 detik",
+   "fungsi": "Mengukur waktu",
+   "guna": "Lari, renang, dan lama permainan",
+   "aman": "Kalungkan talinya agar tidak jatuh"
+  },
+  {
+   "id": "bendera",
+   "nama": "Bendera",
+   "jenis": "sarana",
+   "spek": "30 × 30 cm bertangkai; tiang sudut minimal 1,5 m",
+   "fungsi": "Penanda dan isyarat",
+   "guna": "Hakim garis dan juri lapangan",
+   "aman": "Ujung tiang harus tumpul"
+  },
+  {
+   "id": "pita-ukur",
+   "nama": "Pita Ukur (Meteran)",
+   "jenis": "sarana",
+   "spek": "Panjang 20, 50, atau 100 m",
+   "fungsi": "Mengukur jarak",
+   "guna": "Lompat, lempar, dan membuat lapangan",
+   "aman": "Gulung kembali setelah dipakai"
+  },
+  {
+   "id": "blok-start",
+   "nama": "Blok Start",
+   "jenis": "sarana",
+   "spek": "Dua pijakan yang bisa diatur",
+   "fungsi": "Tumpuan tolakan",
+   "guna": "Start jongkok",
+   "aman": "Tancapkan paku dengan kuat"
+  },
+  {
+   "id": "gawang-lari",
+   "nama": "Gawang Lari",
+   "jenis": "sarana",
+   "spek": "Tinggi 0,762–1,067 m menurut nomor",
+   "fungsi": "Rintangan lari gawang",
+   "guna": "Dilompati sambil berlari",
+   "aman": "Pasang searah lari agar mudah roboh saat tersenggol"
+  },
+  {
+   "id": "tongkat-estafet",
+   "nama": "Tongkat Estafet",
+   "jenis": "sarana",
+   "spek": "Panjang 28–30 cm, berat minimal 50 g",
+   "fungsi": "Dioper antarpelari",
+   "guna": "Lari sambung",
+   "aman": "Permukaannya harus halus"
+  },
+  {
+   "id": "peluru",
+   "nama": "Peluru",
+   "jenis": "sarana",
+   "spek": "Senior 7,26 kg putra dan 4 kg putri",
+   "fungsi": "Alat tolak peluru",
+   "guna": "Ditolak dari dekat leher",
+   "aman": "Jangan dilempar kepada teman"
+  },
+  {
+   "id": "cakram",
+   "nama": "Cakram",
+   "jenis": "sarana",
+   "spek": "Senior 2 kg putra dan 1 kg putri",
+   "fungsi": "Alat lempar cakram",
+   "guna": "Dilempar sambil berputar",
+   "aman": "Pakai kandang pengaman"
+  },
+  {
+   "id": "lembing",
+   "nama": "Lembing",
+   "jenis": "sarana",
+   "spek": "Senior 800 g putra dan 600 g putri",
+   "fungsi": "Alat lempar lembing",
+   "guna": "Dilempar melewati atas bahu",
+   "aman": "Bawa tegak dengan ujung ke bawah"
+  },
+  {
+   "id": "martil",
+   "nama": "Martil",
+   "jenis": "sarana",
+   "spek": "Senior 7,26 kg putra dan 4 kg putri",
+   "fungsi": "Alat lontar martil",
+   "guna": "Diputar lalu dilepas",
+   "aman": "Periksa kawat dan pegangan"
+  },
+  {
+   "id": "sarung-tangan-martil",
+   "nama": "Sarung Tangan Martil",
+   "jenis": "sarana",
+   "spek": "Kulit, ujung jari terbuka",
+   "fungsi": "Melindungi jari",
+   "guna": "Memegang pegangan martil",
+   "aman": "Harus pas di tangan"
+  },
+  {
+   "id": "tiang-mistar",
+   "nama": "Tiang dan Mistar",
+   "jenis": "sarana",
+   "spek": "Mistar 4,00 m, berat maksimal 2 kg",
+   "fungsi": "Rintangan lompat tinggi",
+   "guna": "Diatur naik bertahap",
+   "aman": "Pemula memakai tali karet"
+  },
+  {
+   "id": "matras-lompat",
+   "nama": "Matras Lompat",
+   "jenis": "sarana",
+   "spek": "Anjuran 6 × 4 × 0,7 m",
+   "fungsi": "Meredam pendaratan",
+   "guna": "Lompat tinggi dan latihan salto",
+   "aman": "Rapatkan sambungannya"
+  },
+  {
+   "id": "garu-pasir",
+   "nama": "Garu Pasir",
+   "jenis": "sarana",
+   "spek": "Bergagang panjang",
+   "fungsi": "Meratakan pasir",
+   "guna": "Dipakai setelah setiap lompatan",
+   "aman": "Letakkan dengan gigi menghadap ke bawah"
+  },
+  {
+   "id": "kapur",
+   "nama": "Kapur",
+   "jenis": "sarana",
+   "spek": "Kapur garis atau magnesium",
+   "fungsi": "Membuat garis dan mengeringkan tangan",
+   "guna": "Menandai lapangan",
+   "aman": "Hindari terhirup dan terkena mata"
+  },
+  {
+   "id": "kacamata-renang",
+   "nama": "Kacamata Renang",
+   "jenis": "sarana",
+   "spek": "Lensa kedap air dengan tali elastis",
+   "fungsi": "Melindungi mata",
+   "guna": "Melihat jelas di dalam air",
+   "aman": "Lepas perlahan dari depan"
+  },
+  {
+   "id": "papan-pelampung",
+   "nama": "Papan Pelampung",
+   "jenis": "sarana",
+   "spek": "Busa padat sekitar 45 × 30 cm",
+   "fungsi": "Membantu mengapung",
+   "guna": "Latihan gerakan kaki",
+   "aman": "Bukan alat penyelamat"
+  },
+  {
+   "id": "tali-lintasan",
+   "nama": "Tali Lintasan",
+   "jenis": "sarana",
+   "spek": "Pelampung berdiameter 5–15 cm",
+   "fungsi": "Membatasi lintasan",
+   "guna": "Meredam gelombang",
+   "aman": "Jangan digantungi"
+  },
+  {
+   "id": "ban-penyelamat",
+   "nama": "Ban Penyelamat",
+   "jenis": "sarana",
+   "spek": "Diameter sekitar 75 cm dengan tali lempar",
+   "fungsi": "Menolong orang di air",
+   "guna": "Dilempar kepada korban",
+   "aman": "Harus mudah dijangkau dari semua sisi"
+  },
+  {
+   "id": "papan-loncat",
+   "nama": "Papan Loncat",
+   "jenis": "sarana",
+   "spek": "4,8 × 0,5 m, tinggi 1 dan 3 m",
+   "fungsi": "Memberi tolakan",
+   "guna": "Loncat indah",
+   "aman": "Hanya untuk satu orang"
+  },
+  {
+   "id": "egrang-bambu",
+   "nama": "Egrang Bambu",
+   "jenis": "sarana",
+   "spek": "Panjang sampai 2,75 m, pijakan 50 cm",
+   "fungsi": "Alat berjalan tinggi",
+   "guna": "Lomba egrang",
+   "aman": "Periksa retak dan ikatan pijakan"
+  },
+  {
+   "id": "gacuk",
+   "nama": "Gacuk",
+   "jenis": "sarana",
+   "spek": "Genting tumpul atau batu pipih",
+   "fungsi": "Penanda petak",
+   "guna": "Permainan engklek",
+   "aman": "Tepinya tidak boleh tajam"
+  },
+  {
+   "id": "tali-tambang",
+   "nama": "Tali Tambang",
+   "jenis": "sarana",
+   "spek": "Minimal 33,5 m, keliling 10–12,5 cm",
+   "fungsi": "Alat tarik",
+   "guna": "Tarik tambang",
+   "aman": "Jangan dililitkan ke tangan"
+  },
+  {
+   "id": "matras-tatami",
+   "nama": "Matras / Tatami",
+   "jenis": "sarana",
+   "spek": "1 × 1 m atau 1 × 2 m, tebal 2,5–5 cm",
+   "fungsi": "Alas bertanding dan berlatih",
+   "guna": "Meredam jatuhan",
+   "aman": "Rapatkan sambungan dan bersihkan rutin"
+  },
+  {
+   "id": "matras-gulat",
+   "nama": "Matras Gulat",
+   "jenis": "sarana",
+   "spek": "12 × 12 m, tebal 4–7 cm",
+   "fungsi": "Alas gulat",
+   "guna": "Meredam bantingan",
+   "aman": "Bersihkan dengan disinfektan sebelum dan sesudah dipakai"
+  },
+  {
+   "id": "pelindung-badan",
+   "nama": "Pelindung Badan",
+   "jenis": "sarana",
+   "spek": "Busa tebal, ukuran sesuai tubuh",
+   "fungsi": "Melindungi dada dan perut",
+   "guna": "Pertarungan dan penangkap softball",
+   "aman": "Ikat kencang di punggung"
+  },
+  {
+   "id": "pelindung-kepala",
+   "nama": "Pelindung Kepala",
+   "jenis": "sarana",
+   "spek": "Busa berlapis atau topi bertelinga",
+   "fungsi": "Melindungi kepala",
+   "guna": "Taekwondo, tinju, polo air",
+   "aman": "Tetap harus menghindari benturan"
+  },
+  {
+   "id": "pelindung-tangan",
+   "nama": "Pelindung Tangan",
+   "jenis": "sarana",
+   "spek": "Busa, merah atau biru",
+   "fungsi": "Melindungi kepalan",
+   "guna": "Karate dan taekwondo",
+   "aman": "Cuci dan keringkan setelah dipakai"
+  },
+  {
+   "id": "pelindung-tulang-kering",
+   "nama": "Pelindung Tulang Kering",
+   "jenis": "sarana",
+   "spek": "Plastik atau busa",
+   "fungsi": "Melindungi tulang kering",
+   "guna": "Sepak bola, futsal, bela diri",
+   "aman": "Pakai di dalam kaus kaki"
+  },
+  {
+   "id": "pelindung-lutut",
+   "nama": "Pelindung Lutut",
+   "jenis": "sarana",
+   "spek": "Busa elastis",
+   "fungsi": "Melindungi lutut",
+   "guna": "Voli, takraw, gulat",
+   "aman": "Jangan terlalu ketat"
+  },
+  {
+   "id": "pelindung-gigi",
+   "nama": "Pelindung Gigi",
+   "jenis": "sarana",
+   "spek": "Plastik lentur yang dicetak",
+   "fungsi": "Melindungi gigi dan rahang",
+   "guna": "Semua olahraga kontak",
+   "aman": "Milik pribadi, jangan dipinjamkan"
+  },
+  {
+   "id": "pelindung-telinga",
+   "nama": "Pelindung Telinga",
+   "jenis": "sarana",
+   "spek": "Cangkang lunak dengan tali",
+   "fungsi": "Melindungi daun telinga",
+   "guna": "Gulat",
+   "aman": "Pastikan tidak menekan"
+  },
+  {
+   "id": "pelindung-kemaluan",
+   "nama": "Pelindung Kemaluan",
+   "jenis": "sarana",
+   "spek": "Cangkang keras berlapis",
+   "fungsi": "Melindungi bagian vital",
+   "guna": "Bela diri kontak",
+   "aman": "Dipakai di dalam seragam"
+  },
+  {
+   "id": "sarung-tinju",
+   "nama": "Sarung Tinju",
+   "jenis": "sarana",
+   "spek": "10–16 ons",
+   "fungsi": "Melindungi tangan dan lawan",
+   "guna": "Tinju, kickboxing, sanda",
+   "aman": "Balut tangan lebih dulu"
+  },
+  {
+   "id": "samsak",
+   "nama": "Samsak",
+   "jenis": "sarana",
+   "spek": "Tinggi 1–1,5 m, berat 20–50 kg",
+   "fungsi": "Sasaran latihan",
+   "guna": "Pukulan dan tendangan",
+   "aman": "Gantung pada kait yang kuat"
+  },
+  {
+   "id": "pecing",
+   "nama": "Target / Pecing",
+   "jenis": "sarana",
+   "spek": "Bantalan tangan",
+   "fungsi": "Sasaran latihan bergerak",
+   "guna": "Pukulan dan tendangan",
+   "aman": "Pemegang target harus siap menahan"
+  },
+  {
+   "id": "seragam",
+   "nama": "Seragam Bela Diri",
+   "jenis": "sarana",
+   "spek": "Katun tebal, sabuk menurut tingkat",
+   "fungsi": "Pakaian berlatih",
+   "guna": "Judo, aikido, karate, silat",
+   "aman": "Jaga tetap bersih dan ikat sabuk rapi"
+  },
+  {
+   "id": "senjata-kayu",
+   "nama": "Senjata Latihan",
+   "jenis": "sarana",
+   "spek": "Shinai bambu, bokken, dan jo dari kayu",
+   "fungsi": "Melatih jarak dan ayunan",
+   "guna": "Kendo dan aikido",
+   "aman": "Periksa serpihan sebelum dipakai"
+  },
+  {
+   "id": "cone",
+   "nama": "Cone (Kerucut)",
+   "jenis": "sarana",
+   "spek": "Tinggi 15–40 cm",
+   "fungsi": "Penanda latihan",
+   "guna": "Zig-zag, batas area, sasaran",
+   "aman": "Pilih yang lentur"
+  },
+  {
+   "id": "rompi",
+   "nama": "Rompi Latihan",
+   "jenis": "sarana",
+   "spek": "Dua warna kontras",
+   "fungsi": "Membedakan regu",
+   "guna": "Permainan beregu",
+   "aman": "Cuci setelah dipakai"
+  },
+  {
+   "id": "p3k",
+   "nama": "Kotak P3K",
+   "jenis": "sarana",
+   "spek": "Perban, antiseptik, plester, kompres dingin",
+   "fungsi": "Pertolongan pertama",
+   "guna": "Menangani cedera ringan",
+   "aman": "Periksa isi dan tanggal kedaluwarsa setiap bulan"
+  },
+  {
+   "id": "lapangan-luar",
+   "nama": "Lapangan Luar Ruangan",
+   "jenis": "prasarana",
+   "spek": "Ukuran sesuai cabang",
+   "fungsi": "Tempat berolahraga di udara terbuka",
+   "guna": "Sepak bola, tenis, permainan tradisional",
+   "aman": "Bebas batu dan lubang, drainase baik"
+  },
+  {
+   "id": "stadion",
+   "nama": "Stadion",
+   "jenis": "prasarana",
+   "spek": "Lapangan 105 × 68 m dengan tribun dan lintasan",
+   "fungsi": "Tempat pertandingan besar",
+   "guna": "Sepak bola dan atletik",
+   "aman": "Jalur evakuasi jelas dan tidak terhalang"
+  },
+  {
+   "id": "gor",
+   "nama": "Gedung Olahraga (GOR)",
+   "jenis": "prasarana",
+   "spek": "Ukuran menurut tipe A, B, dan C dalam standar nasional",
+   "fungsi": "Tempat olahraga dalam ruangan",
+   "guna": "Voli, basket, futsal, bulu tangkis",
+   "aman": "Lantai tidak licin, tiang dilapisi bantalan"
+  },
+  {
+   "id": "gelanggang",
+   "nama": "Gelanggang Bela Diri",
+   "jenis": "prasarana",
+   "spek": "Arena sesuai federasi masing-masing",
+   "fungsi": "Tempat pertandingan bela diri",
+   "guna": "Silat, karate, tinju, dan lainnya",
+   "aman": "Matras rapat dan area aman bersih"
+  },
+  {
+   "id": "kayu-kasti",
+   "nama": "Kayu Pemukul Kasti",
+   "jenis": "sarana",
+   "spek": "Panjang 50–60 cm, penampang lonjong paling lebar 5 cm",
+   "fungsi": "Memukul bola kasti",
+   "guna": "Dipegang satu atau dua tangan",
+   "aman": "Periksa retakan; jangan dilempar setelah memukul"
+  },
+  {
+   "id": "bola-kasti",
+   "nama": "Bola Kasti",
+   "jenis": "sarana",
+   "spek": "Keliling 19–21 cm, berat 70–80 g",
+   "fungsi": "Alat utama kasti",
+   "guna": "Dilambungkan, dipukul, dan dilempar ke pelari",
+   "aman": "Pemula memakai bola tenis atau bola busa"
+  },
+  {
+   "id": "tiang-hinggap",
+   "nama": "Tiang Hinggap",
+   "jenis": "sarana",
+   "spek": "Tinggi minimal 1,5 m",
+   "fungsi": "Tempat aman bagi pelari",
+   "guna": "Disentuh pelari agar selamat",
+   "aman": "Ujung tiang dibuat tumpul dan ditancapkan kuat"
+  },
+  {
+   "id": "papan-catur",
+   "nama": "Papan Catur",
+   "jenis": "sarana",
+   "spek": "64 petak dengan sisi 5–6 cm",
+   "fungsi": "Arena permainan catur",
+   "guna": "Menempatkan buah catur",
+   "aman": "Simpan rata agar tidak melengkung"
+  },
+  {
+   "id": "buah-catur",
+   "nama": "Buah Catur",
+   "jenis": "sarana",
+   "spek": "32 buah; tinggi raja sekitar 9,5 cm",
+   "fungsi": "Pasukan setiap pemain",
+   "guna": "Dijalankan sesuai aturan gerak",
+   "aman": "Hitung jumlahnya setelah bermain"
+  },
+  {
+   "id": "jam-catur",
+   "nama": "Jam Catur",
+   "jenis": "sarana",
+   "spek": "Digital atau analog",
+   "fungsi": "Mengatur waktu berpikir",
+   "guna": "Ditekan setelah melangkah",
+   "aman": "Tekan dengan lembut"
+  },
+  {
+   "id": "papan-ludo",
+   "nama": "Papan Ludo",
+   "jenis": "sarana",
+   "spek": "Pola 15 × 15 petak; contoh sisi 24–50 cm",
+   "fungsi": "Arena permainan ludo",
+   "guna": "Lintasan bidak empat warna",
+   "aman": "Simpan di tempat kering"
+  },
+  {
+   "id": "dadu",
+   "nama": "Dadu",
+   "jenis": "sarana",
+   "spek": "Kubus bermata 1–6; contoh sisi 1,6–2 cm",
+   "fungsi": "Menentukan jumlah langkah",
+   "guna": "Dilempar setiap giliran",
+   "aman": "Jauhkan dari balita karena mudah tertelan"
+  },
+  {
+   "id": "pion-ludo",
+   "nama": "Pion Ludo",
+   "jenis": "sarana",
+   "spek": "16 bidak: merah, hijau, biru, kuning",
+   "fungsi": "Penanda posisi pemain",
+   "guna": "Dijalankan sesuai angka dadu",
+   "aman": "Hitung jumlahnya setelah bermain"
+  },
+  {
+   "id": "meja-kursi",
+   "nama": "Meja dan Kursi",
+   "jenis": "sarana",
+   "spek": "Meja catur FIDE 110 × 85 cm, tinggi 74 cm",
+   "fungsi": "Tempat bermain",
+   "guna": "Catur dan pencatatan nilai",
+   "aman": "Pilih kursi yang menopang punggung"
+  },
+  {
+   "id": "tikar",
+   "nama": "Tikar",
+   "jenis": "sarana",
+   "spek": "Contoh 3 × 3 m",
+   "fungsi": "Alas duduk di lantai",
+   "guna": "Ludo dan permainan duduk lain",
+   "aman": "Bersihkan setelah dipakai"
+  },
+  {
+   "id": "ruang-kelas",
+   "nama": "Ruang Kelas",
+   "jenis": "prasarana",
+   "spek": "Terang, tenang, dan berventilasi",
+   "fungsi": "Tempat permainan papan",
+   "guna": "Catur dan ludo",
+   "aman": "Rapikan meja agar jalur keluar bebas"
+  },
+  {
+   "id": "dojo",
+   "nama": "Ruang Latihan (Dojo)",
+   "jenis": "prasarana",
+   "spek": "Bebas, dianjurkan minimal 4 m² per peserta",
+   "fungsi": "Tempat latihan rutin",
+   "guna": "Jurus dan latihan berpasangan",
+   "aman": "Dinding dan tiang diberi bantalan"
+  },
+  {
+   "id": "kolam-renang",
+   "nama": "Kolam Renang",
+   "jenis": "prasarana",
+   "spek": "25 atau 50 m, lintasan 2,5 m",
+   "fungsi": "Tempat olahraga air",
+   "guna": "Renang, polo air, loncat indah",
+   "aman": "Penanda kedalaman, pengawas, dan alat penyelamat"
+  },
+  {
+   "id": "lintasan-atletik",
+   "nama": "Lintasan Atletik",
+   "jenis": "prasarana",
+   "spek": "Oval 400 m, jalur 1,22 m",
+   "fungsi": "Tempat lari dan awalan",
+   "guna": "Lari, lompat, lempar lembing",
+   "aman": "Permukaan rata dan tidak berlubang"
+  },
+  {
+   "id": "bak-lompat",
+   "nama": "Bak Lompat",
+   "jenis": "prasarana",
+   "spek": "Lebar 2,75–3 m",
+   "fungsi": "Tempat mendarat",
+   "guna": "Lompat jauh dan jangkit",
+   "aman": "Gemburkan pasir dan buang benda tajam"
+  },
+  {
+   "id": "lingkaran-lempar",
+   "nama": "Lingkaran Lempar",
+   "jenis": "prasarana",
+   "spek": "Diameter 2,135 m atau 2,50 m",
+   "fungsi": "Tempat melempar",
+   "guna": "Peluru, cakram, martil",
+   "aman": "Kandang pengaman untuk cakram dan martil"
+  },
+  {
+   "id": "tribun",
+   "nama": "Tribun Penonton",
+   "jenis": "pendukung",
+   "spek": "Berundak, dengan pagar pengaman",
+   "fungsi": "Tempat menonton",
+   "guna": "Pertandingan dan upacara",
+   "aman": "Kapasitas dibatasi, jalur keluar lapang"
+  },
+  {
+   "id": "ruang-ganti",
+   "nama": "Ruang Ganti",
+   "jenis": "pendukung",
+   "spek": "Terpisah putra dan putri, dengan loker",
+   "fungsi": "Berganti pakaian",
+   "guna": "Sebelum dan sesudah olahraga",
+   "aman": "Lantai kering dan ada kunci"
+  },
+  {
+   "id": "toilet",
+   "nama": "Toilet",
+   "jenis": "pendukung",
+   "spek": "Terpisah putra dan putri, termasuk untuk difabel",
+   "fungsi": "Kebersihan diri",
+   "guna": "Peserta dan penonton",
+   "aman": "Dibersihkan rutin dan cukup air"
+  },
+  {
+   "id": "ruang-kesehatan",
+   "nama": "Ruang Kesehatan",
+   "jenis": "pendukung",
+   "spek": "Tempat tidur periksa dan kotak P3K",
+   "fungsi": "Menangani cedera",
+   "guna": "Pertolongan pertama",
+   "aman": "Mudah dijangkau ambulans"
+  },
+  {
+   "id": "ruang-wasit",
+   "nama": "Ruang Wasit",
+   "jenis": "pendukung",
+   "spek": "Meja, kursi, dan loker",
+   "fungsi": "Tempat persiapan wasit",
+   "guna": "Rapat dan istirahat",
+   "aman": "Terpisah dari ruang pemain"
+  },
+  {
+   "id": "gudang-alat",
+   "nama": "Gudang Peralatan",
+   "jenis": "pendukung",
+   "spek": "Rak berlabel dan pintu terkunci",
+   "fungsi": "Menyimpan sarana",
+   "guna": "Merapikan alat setelah pelajaran",
+   "aman": "Benda berat di rak bawah"
+  },
+  {
+   "id": "pencahayaan",
+   "nama": "Pencahayaan",
+   "jenis": "pendukung",
+   "spek": "Merata dan tidak menyilaukan; laga voli minimal 300 lux",
+   "fungsi": "Menerangi arena",
+   "guna": "Latihan malam dan ruang tertutup",
+   "aman": "Lampu dilindungi jaring"
+  },
+  {
+   "id": "ventilasi",
+   "nama": "Ventilasi",
+   "jenis": "pendukung",
+   "spek": "Bukaan silang atau kipas",
+   "fungsi": "Mengalirkan udara",
+   "guna": "Menjaga kesejukan",
+   "aman": "Jendela tinggi agar tidak terkena bola"
+  },
+  {
+   "id": "parkir",
+   "nama": "Area Parkir",
+   "jenis": "pendukung",
+   "spek": "Dipisahkan dari area bermain",
+   "fungsi": "Menata kendaraan",
+   "guna": "Peserta dan penonton",
+   "aman": "Jalur ambulans selalu kosong"
+  },
+  {
+   "id": "papan-skor",
+   "nama": "Papan Skor",
+   "jenis": "pendukung",
+   "spek": "Manual atau digital",
+   "fungsi": "Menampilkan nilai dan waktu",
+   "guna": "Semua pertandingan",
+   "aman": "Dipasang kokoh di luar area bermain"
+  }
+ ]
+}
